@@ -1,0 +1,7 @@
+{
+  "name": "PrestoClone AI E-commerce  hermosa",
+  "description": "An AI-enhanced e-commerce storefront for a high-end clothing store. Users can browse products, manage a shopping cart, and interact with a Gemini-powered sales assistant to find items and get help.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
